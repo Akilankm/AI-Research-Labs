@@ -1,0 +1,10 @@
+name: ai-research-labs-models
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.13.0
+      - transformers==5.14.1
+      - safetensors

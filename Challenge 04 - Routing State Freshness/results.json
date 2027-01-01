@@ -1,0 +1,235 @@
+{
+  "synthetic": true,
+  "GPU_benchmark": false,
+  "fixed_cache_residency": true,
+  "scenarios": {
+    "no_stall": {
+      "1": {
+        "poll_only": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 7.0,
+          "max_ttft_proxy_units": 7.0,
+          "mean_abs_selected_queue_error_units": 2.625,
+          "cache_hit_rate": 1.0,
+          "assignments_by_worker": [
+            40,
+            40,
+            40,
+            0
+          ]
+        },
+        "dispatch_reservation": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 2.5,
+          "max_ttft_proxy_units": 2.5,
+          "mean_abs_selected_queue_error_units": 0.0,
+          "cache_hit_rate": 1.0,
+          "assignments_by_worker": [
+            40,
+            40,
+            20,
+            20
+          ]
+        }
+      },
+      "5": {
+        "poll_only": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 7.0,
+          "max_ttft_proxy_units": 7.0,
+          "mean_abs_selected_queue_error_units": 2.625,
+          "cache_hit_rate": 1.0,
+          "assignments_by_worker": [
+            40,
+            40,
+            40,
+            0
+          ]
+        },
+        "dispatch_reservation": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 2.5,
+          "max_ttft_proxy_units": 2.5,
+          "mean_abs_selected_queue_error_units": 0.0,
+          "cache_hit_rate": 1.0,
+          "assignments_by_worker": [
+            40,
+            40,
+            20,
+            20
+          ]
+        }
+      },
+      "10": {
+        "poll_only": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 11.0,
+          "max_ttft_proxy_units": 11.0,
+          "mean_abs_selected_queue_error_units": 3.958,
+          "cache_hit_rate": 1.0,
+          "assignments_by_worker": [
+            40,
+            40,
+            40,
+            0
+          ]
+        },
+        "dispatch_reservation": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 2.5,
+          "max_ttft_proxy_units": 2.5,
+          "mean_abs_selected_queue_error_units": 0.0,
+          "cache_hit_rate": 1.0,
+          "assignments_by_worker": [
+            40,
+            40,
+            20,
+            20
+          ]
+        }
+      },
+      "20": {
+        "poll_only": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 16.75,
+          "max_ttft_proxy_units": 19.0,
+          "mean_abs_selected_queue_error_units": 6.625,
+          "cache_hit_rate": 1.0,
+          "assignments_by_worker": [
+            48,
+            32,
+            40,
+            0
+          ]
+        },
+        "dispatch_reservation": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 2.5,
+          "max_ttft_proxy_units": 2.5,
+          "mean_abs_selected_queue_error_units": 0.0,
+          "cache_hit_rate": 1.0,
+          "assignments_by_worker": [
+            40,
+            40,
+            20,
+            20
+          ]
+        }
+      }
+    },
+    "hidden_worker_stall": {
+      "1": {
+        "poll_only": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 41.25,
+          "max_ttft_proxy_units": 59.0,
+          "mean_abs_selected_queue_error_units": 6.525,
+          "cache_hit_rate": 0.85,
+          "assignments_by_worker": [
+            34,
+            40,
+            30,
+            16
+          ]
+        },
+        "dispatch_reservation": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 10.75,
+          "max_ttft_proxy_units": 13.5,
+          "mean_abs_selected_queue_error_units": 0.0,
+          "cache_hit_rate": 0.9583,
+          "assignments_by_worker": [
+            31,
+            44,
+            24,
+            21
+          ]
+        }
+      },
+      "5": {
+        "poll_only": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 41.25,
+          "max_ttft_proxy_units": 59.0,
+          "mean_abs_selected_queue_error_units": 6.525,
+          "cache_hit_rate": 0.85,
+          "assignments_by_worker": [
+            34,
+            40,
+            30,
+            16
+          ]
+        },
+        "dispatch_reservation": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 10.75,
+          "max_ttft_proxy_units": 13.5,
+          "mean_abs_selected_queue_error_units": 0.0,
+          "cache_hit_rate": 0.9583,
+          "assignments_by_worker": [
+            31,
+            44,
+            24,
+            21
+          ]
+        }
+      },
+      "10": {
+        "poll_only": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 53.25,
+          "max_ttft_proxy_units": 88.5,
+          "mean_abs_selected_queue_error_units": 14.2,
+          "cache_hit_rate": 0.8167,
+          "assignments_by_worker": [
+            30,
+            40,
+            38,
+            12
+          ]
+        },
+        "dispatch_reservation": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 11.5,
+          "max_ttft_proxy_units": 32.5,
+          "mean_abs_selected_queue_error_units": 0.5,
+          "cache_hit_rate": 0.9583,
+          "assignments_by_worker": [
+            31,
+            44,
+            20,
+            25
+          ]
+        }
+      },
+      "20": {
+        "poll_only": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 71.5,
+          "max_ttft_proxy_units": 84.0,
+          "mean_abs_selected_queue_error_units": 13.308,
+          "cache_hit_rate": 0.9333,
+          "assignments_by_worker": [
+            32,
+            40,
+            32,
+            16
+          ]
+        },
+        "dispatch_reservation": {
+          "requests": 120,
+          "p95_ttft_proxy_units": 11.5,
+          "max_ttft_proxy_units": 32.5,
+          "mean_abs_selected_queue_error_units": 0.5,
+          "cache_hit_rate": 0.9583,
+          "assignments_by_worker": [
+            31,
+            44,
+            20,
+            25
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "synthetic": true,
+  "real_customer_data": false,
+  "LLM_used": false,
+  "scenarios": {
+    "high_demand": {
+      "baseline": {
+        "arrivals": 100,
+        "completed_by_horizon": 58,
+        "remaining_at_horizon": 42,
+        "p95_cycle_all_arrivals_units": 199.0,
+        "last_completion_units": 506.0,
+        "reviewed_all_after_drain": true,
+        "review_never_before_prep": true,
+        "staff_count": 3,
+        "nominal_capacity_per_unit": 0.2
+      },
+      "task_automation": {
+        "arrivals": 100,
+        "completed_by_horizon": 59,
+        "remaining_at_horizon": 41,
+        "p95_cycle_all_arrivals_units": 195.0,
+        "last_completion_units": 502.0,
+        "reviewed_all_after_drain": true,
+        "review_never_before_prep": true,
+        "staff_count": 3,
+        "nominal_capacity_per_unit": 0.2
+      },
+      "redeploy_capacity": {
+        "arrivals": 100,
+        "completed_by_horizon": 98,
+        "remaining_at_horizon": 2,
+        "p95_cycle_all_arrivals_units": 7.0,
+        "last_completion_units": 304.0,
+        "reviewed_all_after_drain": true,
+        "review_never_before_prep": true,
+        "staff_count": 3,
+        "nominal_capacity_per_unit": 0.4
+      }
+    },
+    "low_demand": {
+      "baseline": {
+        "arrivals": 38,
+        "completed_by_horizon": 37,
+        "remaining_at_horizon": 1,
+        "p95_cycle_all_arrivals_units": 11.0,
+        "last_completion_units": 307.0,
+        "reviewed_all_after_drain": true,
+        "review_never_before_prep": true,
+        "staff_count": 3,
+        "nominal_capacity_per_unit": 0.2
+      },
+      "task_automation": {
+        "arrivals": 38,
+        "completed_by_horizon": 37,
+        "remaining_at_horizon": 1,
+        "p95_cycle_all_arrivals_units": 7.0,
+        "last_completion_units": 303.0,
+        "reviewed_all_after_drain": true,
+        "review_never_before_prep": true,
+        "staff_count": 3,
+        "nominal_capacity_per_unit": 0.2
+      },
+      "redeploy_capacity": {
+        "arrivals": 38,
+        "completed_by_horizon": 37,
+        "remaining_at_horizon": 1,
+        "p95_cycle_all_arrivals_units": 7.0,
+        "last_completion_units": 303.0,
+        "reviewed_all_after_drain": true,
+        "review_never_before_prep": true,
+        "staff_count": 3,
+        "nominal_capacity_per_unit": 0.4
+      }
+    }
+  }
+}

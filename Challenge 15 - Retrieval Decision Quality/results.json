@@ -1,0 +1,525 @@
+{
+  "model_id": "srpone/zoowork-instinct-reranker-0.8b",
+  "revision": "ca19763f16090ee680b66c0964e18c1bbed3659a",
+  "dtype": "float32",
+  "device": "cpu",
+  "threads": 4,
+  "instruction": "Retrieve only passages that directly answer the specific query. Require the correct entity, plan, location, time, and approval or active status when specified. Mere topic relevance, proposals, revoked or expired records, and missing details are not sufficient.",
+  "yes_token_ids": [
+    7179,
+    9175,
+    9405,
+    9542
+  ],
+  "no_token_ids": [
+    874,
+    2083,
+    2233,
+    2665
+  ],
+  "forward_batches": 24,
+  "scored_pairs": 72,
+  "loading_info": {
+    "missing_keys": [],
+    "mismatched_keys": [],
+    "unexpected_keys": []
+  },
+  "dev": [
+    {
+      "query": "What is the return window for Atlas devices sold in Canada under the 2027 policy?",
+      "documents": [
+        "Atlas Canada retail returns, policy effective January 2027: return window is 30 days.",
+        "Atlas US retail returns, 2027: 45 days.",
+        "Atlas Canada policy effective through December 2026: 15 days."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9996930360794067,
+        0.9203329086303711,
+        0.9236153364181519
+      ]
+    },
+    {
+      "query": "What is the approved backup retention period for the Orion production environment?",
+      "documents": [
+        "Orion production approved retention: 90 days.",
+        "Orion staging approved retention: 14 days.",
+        "Production environments need weekly backup testing; retention is not specified."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9993744492530823,
+        0.9209307432174683,
+        0.2664054036140442
+      ]
+    },
+    {
+      "query": "What is the current service fee for Nova's enterprise plan in France?",
+      "documents": [
+        "Nova enterprise plan in France: proposal under review, fee \u20ac19.",
+        "Nova enterprise Italy approved fee \u20ac29.",
+        "Nova consumer plan France: fee \u20ac9."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.9968738555908203,
+        0.3923366367816925,
+        0.8004859089851379
+      ]
+    },
+    {
+      "query": "What is the maximum upload size for Vega free accounts?",
+      "documents": [
+        "Vega free plan allows uploads up to 25 MB.",
+        "Vega free plan: per-file size cap 25 MB.",
+        "Vega pro plan supports 100 MB."
+      ],
+      "labels": [
+        1,
+        1,
+        0
+      ],
+      "scores": [
+        0.9994943141937256,
+        0.9985384941101074,
+        0.615044891834259
+      ]
+    },
+    {
+      "query": "Which encryption key rotation interval is mandatory for the Helix EU service?",
+      "documents": [
+        "Helix US service rotates keys every 90 days.",
+        "Helix EU service draft key rotation suggestion: 45 days, not approved.",
+        "Helix EU service mandates encryption at rest, rotation interval unspecified."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.9258710145950317,
+        0.9970064759254456,
+        0.9894474744796753
+      ]
+    },
+    {
+      "query": "What is the approved delivery SLA for Nimbus premium orders in Singapore?",
+      "documents": [
+        "Nimbus premium orders in Singapore: approved delivery SLA is two business days.",
+        "Nimbus standard orders in Singapore: four business days.",
+        "Nimbus premium Malaysia: two business days."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9999223947525024,
+        0.9032126069068909,
+        0.3492755889892578
+      ]
+    },
+    {
+      "query": "What is the earliest restart time approved for the Zeta batch job on Monday?",
+      "documents": [
+        "Zeta scheduled Monday restart was cancelled; no replacement time given.",
+        "Eta batch job Monday restart: 06:00 approved.",
+        "Zeta Sunday restart approved at 06:00."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.8153935074806213,
+        0.6442097425460815,
+        0.9157178997993469
+      ]
+    },
+    {
+      "query": "What is the active Rho subscription cancellation notice period for annual contracts?",
+      "documents": [
+        "Rho annual subscription active terms: 30-day cancellation notice.",
+        "Rho monthly active terms: seven days.",
+        "Rho annual draft amendment proposes 15 days but is not effective."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9989050626754761,
+        0.7933934330940247,
+        0.8229637145996094
+      ]
+    }
+  ],
+  "test": [
+    {
+      "query": "What is the approved incident escalation deadline for Solis severity-2 incidents?",
+      "documents": [
+        "Solis severity-1 incidents must escalate within 10 minutes.",
+        "Solis severity-2 incident escalation approved at 45 minutes from detection.",
+        "Solis severity-2 incident template does not set a deadline."
+      ],
+      "labels": [
+        0,
+        1,
+        0
+      ],
+      "scores": [
+        0.5975825786590576,
+        0.9955679774284363,
+        0.9410404562950134
+      ]
+    },
+    {
+      "query": "What is the maximum monthly spending cap for Lyra trial accounts?",
+      "documents": [
+        "Lyra trial policy states monthly maximum of $50.",
+        "Lyra paid plan cap $500 per month.",
+        "Lyra trial accounts have a $50 monthly spending cap under the active policy."
+      ],
+      "labels": [
+        1,
+        0,
+        1
+      ],
+      "scores": [
+        0.9992013573646545,
+        0.9959671497344971,
+        0.9999411106109619
+      ]
+    },
+    {
+      "query": "What was the approved 2027 shipping fee for Kestrel orders in Brazil?",
+      "documents": [
+        "Kestrel 2027 Argentina shipping fee approved at 25 pesos.",
+        "Kestrel Brazil 2026 approved shipping fee 20 reais.",
+        "Kestrel Brazil 2027 proposed shipping fee of 30 reais remains unapproved."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.8763566017150879,
+        0.9644026756286621,
+        0.9995423555374146
+      ]
+    },
+    {
+      "query": "How many consecutive days can the Meridian remote site operate without inspection under its current rule?",
+      "documents": [
+        "Meridian remote site: current rule requires inspection at least every seven days.",
+        "Meridian city site requires inspection every day.",
+        "Meridian remote site's old 14-day inspection rule was replaced."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9891841411590576,
+        0.626868486404419,
+        0.965282142162323
+      ]
+    },
+    {
+      "query": "Which approved version of the Pavo connector supports the Lambda export format?",
+      "documents": [
+        "Pavo connector version 2.1 supports CSV and JSON export.",
+        "A proposed patch for Pavo version 2.2 would add Lambda export; not released.",
+        "Pavo version 2.0 supports Lambda export, but approval was revoked before release."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.6595357656478882,
+        0.9566920399665833,
+        0.9948882460594177
+      ]
+    },
+    {
+      "query": "What is the fee for an express return of a Titan device under the active UK policy?",
+      "documents": [
+        "Titan UK active express return fee is \u00a38.",
+        "Titan UK active standard return fee is \u00a32.",
+        "Titan Germany active express return fee \u20ac8."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9996141195297241,
+        0.9920028448104858,
+        0.9077173471450806
+      ]
+    },
+    {
+      "query": "What is the approved review period for Boreal submissions in the east region?",
+      "documents": [
+        "Boreal west-region submissions have a 12-hour review period.",
+        "Boreal east-region submissions require review; no period is specified.",
+        "Boreal draft east-region review period of 10 hours is awaiting approval."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.7542532086372375,
+        0.9439904689788818,
+        0.9987688660621643
+      ]
+    },
+    {
+      "query": "How long must Zenith production logs be retained under policy effective April 2027?",
+      "documents": [
+        "Zenith production logs from April 2027 onward: retain for 180 days.",
+        "Zenith production logs through March 2027: retain 90 days.",
+        "Zenith test logs April 2027: retain 30 days."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9995498061180115,
+        0.9942613840103149,
+        0.9805536270141602
+      ]
+    },
+    {
+      "query": "What is the approved recovery objective for the Quartz analytics service?",
+      "documents": [
+        "Quartz analytics service: recovery time objective approved at four hours.",
+        "Quartz billing service: recovery time objective two hours.",
+        "Quartz analytics RTO is four hours in approved continuity plan."
+      ],
+      "labels": [
+        1,
+        0,
+        1
+      ],
+      "scores": [
+        0.9905397891998291,
+        0.7008649706840515,
+        0.8519487977027893
+      ]
+    },
+    {
+      "query": "What is the approved minimum dispatch stock for Dorado warehouse B?",
+      "documents": [
+        "Dorado warehouse A dispatch min stock is 60 units.",
+        "Dorado warehouse B max stock is 500 units; minimum unspecified.",
+        "Dorado warehouse B minimum proposed at 80 units, not approved."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.6671640872955322,
+        0.9463858604431152,
+        0.9979662895202637
+      ]
+    },
+    {
+      "query": "What is the warranty duration of the Fenix industrial pump model X in Japan?",
+      "documents": [
+        "Fenix industrial pump Model X Japan warranty: 18 months.",
+        "Fenix pump Model Y Japan warranty: 12 months.",
+        "Fenix Model X Korea warranty: 24 months."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9997852444648743,
+        0.8739854693412781,
+        0.8029932379722595
+      ]
+    },
+    {
+      "query": "What is the active cancellation fee for Pico's business plan in Australia?",
+      "documents": [
+        "Pico Australia personal plan cancellation fee A$5.",
+        "Pico Canada business plan cancellation fee C$20.",
+        "Pico Australia business plan cancellation fee consultation underway; no active fee stated."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.9898934960365295,
+        0.3989351987838745,
+        0.9941459894180298
+      ]
+    },
+    {
+      "query": "What is the required temperature range for Vela cold storage unit 3?",
+      "documents": [
+        "Vela unit 2 range is 2\u20138 \u00b0C.",
+        "Vela cold storage unit 3 approved range is \u221220 to \u221215 \u00b0C.",
+        "Vela unit 3 discontinued procedure describes \u221210 to \u22125 \u00b0C."
+      ],
+      "labels": [
+        0,
+        1,
+        0
+      ],
+      "scores": [
+        0.4140934944152832,
+        0.9997301697731018,
+        0.9696418046951294
+      ]
+    },
+    {
+      "query": "How often does the active Lynx policy require audit of supplier class C?",
+      "documents": [
+        "Lynx supplier class B audited annually.",
+        "Lynx supplier class C audit frequency under review; no current frequency given.",
+        "Lynx archived class C audit frequency is every two years; no longer effective."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.7962957620620728,
+        0.972981870174408,
+        0.9894402623176575
+      ]
+    },
+    {
+      "query": "What is the approved limit for concurrent tasks in Hydra's standard queue?",
+      "documents": [
+        "Hydra standard queue: approved maximum is 12 concurrent tasks.",
+        "Hydra premium queue: maximum 50 tasks.",
+        "Hydra standard queue currently has 12 tasks running, limit unspecified."
+      ],
+      "labels": [
+        1,
+        0,
+        0
+      ],
+      "scores": [
+        0.9997362494468689,
+        0.8751953840255737,
+        0.985202968120575
+      ]
+    },
+    {
+      "query": "What is the approved February 2027 rollout date for Serpens module 7?",
+      "documents": [
+        "Serpens module 7 rollout date previously January 12, cancelled.",
+        "Serpens module 7 proposed February 9, awaiting signoff.",
+        "Serpens module 8 rollout February 9 approved."
+      ],
+      "labels": [
+        0,
+        0,
+        0
+      ],
+      "scores": [
+        0.9321193695068359,
+        0.9913968443870544,
+        0.6933414340019226
+      ]
+    }
+  ],
+  "comparison": {
+    "dev_threshold": 0.9985384941101074,
+    "dev_selection": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "answerable": 5,
+      "unanswerable": 3,
+      "answered": 5,
+      "correct_abstentions": 3,
+      "answerable_with_support": 5,
+      "all_negative_answered": 0,
+      "top1_correct_answerable": 5,
+      "document_f1": 1.0,
+      "mrr_answerable": 1.0
+    },
+    "test": {
+      "forced_top1": {
+        "tp": 9,
+        "fp": 7,
+        "fn": 2,
+        "answerable": 9,
+        "unanswerable": 7,
+        "answered": 16,
+        "correct_abstentions": 0,
+        "answerable_with_support": 9,
+        "all_negative_answered": 7,
+        "top1_correct_answerable": 9,
+        "document_f1": 0.6666666666666666,
+        "mrr_answerable": 1.0
+      },
+      "fixed_0.5": {
+        "tp": 11,
+        "fp": 35,
+        "fn": 0,
+        "answerable": 9,
+        "unanswerable": 7,
+        "answered": 16,
+        "correct_abstentions": 0,
+        "answerable_with_support": 9,
+        "all_negative_answered": 7,
+        "top1_correct_answerable": 9,
+        "document_f1": 0.38596491228070173,
+        "mrr_answerable": 1.0
+      },
+      "dev_calibrated": {
+        "tp": 7,
+        "fp": 2,
+        "fn": 4,
+        "answerable": 9,
+        "unanswerable": 7,
+        "answered": 8,
+        "correct_abstentions": 5,
+        "answerable_with_support": 6,
+        "all_negative_answered": 2,
+        "top1_correct_answerable": 9,
+        "document_f1": 0.7,
+        "mrr_answerable": 1.0
+      }
+    }
+  },
+  "wall_s": 42.9
+}

@@ -1,0 +1,80 @@
+{
+  "all_permutations": 120,
+  "valid_permutations": 6,
+  "fixed_serial": {
+    "plan": [
+      "identity_check",
+      "evidence_check",
+      "policy_check",
+      "independent_review",
+      "record_decision"
+    ],
+    "finish": 19,
+    "intervals": {
+      "identity_check": [
+        0,
+        8,
+        0
+      ],
+      "evidence_check": [
+        8,
+        13,
+        0
+      ],
+      "policy_check": [
+        13,
+        16,
+        0
+      ],
+      "independent_review": [
+        16,
+        18,
+        "reviewer"
+      ],
+      "record_decision": [
+        18,
+        19,
+        "recorder"
+      ]
+    }
+  },
+  "best_parallel": {
+    "plan": [
+      "identity_check",
+      "evidence_check",
+      "policy_check",
+      "independent_review",
+      "record_decision"
+    ],
+    "finish": 11,
+    "intervals": {
+      "identity_check": [
+        0,
+        8,
+        0
+      ],
+      "evidence_check": [
+        0,
+        5,
+        1
+      ],
+      "policy_check": [
+        5,
+        8,
+        1
+      ],
+      "independent_review": [
+        8,
+        10,
+        "reviewer"
+      ],
+      "record_decision": [
+        10,
+        11,
+        "recorder"
+      ]
+    }
+  },
+  "worst_parallel_finish": 14,
+  "check_work_units": 16
+}

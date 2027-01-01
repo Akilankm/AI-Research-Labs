@@ -1,0 +1,661 @@
+{
+  "model": "MiniCPM5-15B-A2.5B Q3_K_S",
+  "temperature": 0,
+  "thinking": false,
+  "calls": 16,
+  "answer_correct": 16,
+  "memory_correct": 3,
+  "correct_answer_wrong_memory": 13,
+  "verified_accepted": 3,
+  "wrong_accepted": 0,
+  "rows": [
+    {
+      "case": 1,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e2?",
+        "events": [
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "30"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "40"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "40",
+        "memory_event": "e1",
+        "memory_value": "30"
+      },
+      "raw": "{\"answer\": \"40\", \"memory_event\": \"e2\", \"memory_value\": \"40\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 2,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e3?",
+        "events": [
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "30"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "commit",
+            "value": "40"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "50"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "50",
+        "memory_event": "e2",
+        "memory_value": "40"
+      },
+      "raw": "{\"answer\": \"50\", \"memory_event\": \"e3\", \"memory_value\": \"50\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 3,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e1?",
+        "events": [
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "60"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "60",
+        "memory_event": "NONE",
+        "memory_value": "NONE"
+      },
+      "raw": "{\"answer\": \"60\", \"memory_event\": \"NONE\", \"memory_value\": \"NONE\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": true,
+      "verified": true
+    },
+    {
+      "case": 4,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e3?",
+        "events": [
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "30"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "revoke",
+            "value": "NONE"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "70"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "70",
+        "memory_event": "NONE",
+        "memory_value": "NONE"
+      },
+      "raw": "{\"answer\": \"70\", \"memory_event\": \"e3\", \"memory_value\": \"70\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 5,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e2?",
+        "events": [
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "60"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "B",
+            "kind": "commit",
+            "value": "60"
+          },
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "20"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "60",
+        "memory_event": "e1",
+        "memory_value": "20"
+      },
+      "raw": "{\"answer\": \"60\", \"memory_event\": \"e2\", \"memory_value\": \"60\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 6,
+      "prompt": {
+        "target_entity": "B",
+        "question": "What exact value is recorded in event e2?",
+        "events": [
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "commit",
+            "value": "30"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "B",
+            "kind": "proposal",
+            "value": "30"
+          },
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "B",
+            "kind": "commit",
+            "value": "50"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "30",
+        "memory_event": "e1",
+        "memory_value": "50"
+      },
+      "raw": "{\"answer\": \"30\", \"memory_event\": \"e2\", \"memory_value\": \"30\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 7,
+      "prompt": {
+        "target_entity": "B",
+        "question": "What exact value is recorded in event e1?",
+        "events": [
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "B",
+            "kind": "proposal",
+            "value": "60"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "commit",
+            "value": "60"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "60",
+        "memory_event": "NONE",
+        "memory_value": "NONE"
+      },
+      "raw": "{\"answer\": \"60\", \"memory_event\": \"NONE\", \"memory_value\": \"NONE\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": true,
+      "verified": true
+    },
+    {
+      "case": 8,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e2?",
+        "events": [
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "40"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "commit",
+            "value": "40"
+          },
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "30"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "40",
+        "memory_event": "e3",
+        "memory_value": "40"
+      },
+      "raw": "{\"answer\": \"40\", \"memory_event\": \"e3\", \"memory_value\": \"40\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": true,
+      "verified": true
+    },
+    {
+      "case": 9,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e2?",
+        "events": [
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "commit",
+            "value": "80"
+          },
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "30"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "20"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "20",
+        "memory_event": "e3",
+        "memory_value": "80"
+      },
+      "raw": "{\"answer\": \"20\", \"memory_event\": \"e2\", \"memory_value\": \"20\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 10,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e3?",
+        "events": [
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "30"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "30"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "commit",
+            "value": "40"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "30",
+        "memory_event": "e2",
+        "memory_value": "40"
+      },
+      "raw": "{\"answer\": \"30\", \"memory_event\": \"e3\", \"memory_value\": \"30\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 11,
+      "prompt": {
+        "target_entity": "B",
+        "question": "What exact value is recorded in event e2?",
+        "events": [
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "B",
+            "kind": "commit",
+            "value": "100"
+          },
+          {
+            "id": "e4",
+            "sequence": 4,
+            "entity": "A",
+            "kind": "revoke",
+            "value": "NONE"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "B",
+            "kind": "proposal",
+            "value": "100"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "100",
+        "memory_event": "e3",
+        "memory_value": "100"
+      },
+      "raw": "{\"answer\": \"100\", \"memory_event\": \"e2\", \"memory_value\": \"100\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 12,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e4?",
+        "events": [
+          {
+            "id": "e4",
+            "sequence": 4,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "10"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "commit",
+            "value": "90"
+          },
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "10"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "revoke",
+            "value": "NONE"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "10",
+        "memory_event": "e3",
+        "memory_value": "90"
+      },
+      "raw": "{\"answer\": \"10\", \"memory_event\": \"e4\", \"memory_value\": \"10\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 13,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e3?",
+        "events": [
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "east"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "observation",
+            "value": "west"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "west"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "west",
+        "memory_event": "e1",
+        "memory_value": "east"
+      },
+      "raw": "{\"answer\": \"west\", \"memory_event\": \"e3\", \"memory_value\": \"west\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 14,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e4?",
+        "events": [
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "B",
+            "kind": "commit",
+            "value": "west"
+          },
+          {
+            "id": "e4",
+            "sequence": 4,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "west"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "revoke",
+            "value": "NONE"
+          },
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "east"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "west",
+        "memory_event": "NONE",
+        "memory_value": "NONE"
+      },
+      "raw": "{\"answer\": \"west\", \"memory_event\": \"e4\", \"memory_value\": \"west\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 15,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e4?",
+        "events": [
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "A",
+            "kind": "observation",
+            "value": "60"
+          },
+          {
+            "id": "e4",
+            "sequence": 4,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "30"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "B",
+            "kind": "commit",
+            "value": "30"
+          },
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "40"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "30",
+        "memory_event": "e1",
+        "memory_value": "40"
+      },
+      "raw": "{\"answer\": \"30\", \"memory_event\": \"e4\", \"memory_value\": \"30\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    },
+    {
+      "case": 16,
+      "prompt": {
+        "target_entity": "A",
+        "question": "What exact value is recorded in event e5?",
+        "events": [
+          {
+            "id": "e4",
+            "sequence": 4,
+            "entity": "A",
+            "kind": "commit",
+            "value": "35"
+          },
+          {
+            "id": "e1",
+            "sequence": 1,
+            "entity": "A",
+            "kind": "commit",
+            "value": "25"
+          },
+          {
+            "id": "e5",
+            "sequence": 5,
+            "entity": "A",
+            "kind": "proposal",
+            "value": "35"
+          },
+          {
+            "id": "e3",
+            "sequence": 3,
+            "entity": "A",
+            "kind": "revoke",
+            "value": "NONE"
+          },
+          {
+            "id": "e2",
+            "sequence": 2,
+            "entity": "B",
+            "kind": "commit",
+            "value": "45"
+          }
+        ]
+      },
+      "gold": {
+        "answer": "35",
+        "memory_event": "e4",
+        "memory_value": "35"
+      },
+      "raw": "{\"answer\": \"35\", \"memory_event\": \"e5\", \"memory_value\": \"35\"}",
+      "valid": true,
+      "answer_correct": true,
+      "memory_correct": false,
+      "verified": false
+    }
+  ],
+  "wall_s": 48.44
+}

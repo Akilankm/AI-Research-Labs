@@ -1,0 +1,18 @@
+[
+  {
+    "threshold": 0.95,
+    "accepted": 30,
+    "errors": 0,
+    "coverage": 0.06,
+    "upper_error_bound": 0.11570330822202779,
+    "passes": false
+  },
+  {
+    "threshold": 0.7,
+    "accepted": 400,
+    "errors": 0,
+    "coverage": 0.8,
+    "upper_error_bound": 0.009179804583665296,
+    "passes": true
+  }
+]

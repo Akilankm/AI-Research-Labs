@@ -1,0 +1,26 @@
+{
+  "blind_retry": {
+    "intents": 60,
+    "confirmed_by_caller": 60,
+    "unresolved_by_caller": 0,
+    "actual_effects": 80,
+    "duplicate_effects": 20,
+    "missing_effects": 0
+  },
+  "stop_on_unknown": {
+    "intents": 60,
+    "confirmed_by_caller": 20,
+    "unresolved_by_caller": 40,
+    "actual_effects": 40,
+    "duplicate_effects": 0,
+    "missing_effects": 20
+  },
+  "idempotent": {
+    "intents": 60,
+    "confirmed_by_caller": 60,
+    "unresolved_by_caller": 0,
+    "actual_effects": 60,
+    "duplicate_effects": 0,
+    "missing_effects": 0
+  }
+}

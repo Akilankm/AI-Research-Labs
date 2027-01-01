@@ -1,0 +1,419 @@
+{
+  "model": "MiniCPM5-15B-A2.5B Q3_K_S",
+  "calls": 32,
+  "cases": [
+    {
+      "case": 1,
+      "request": "Set the archive quota to 2.5 GiB.",
+      "expected_bytes": 2684354560,
+      "direct": {
+        "raw": "{\"quota_bytes\": 2684354560}",
+        "object": {
+          "quota_bytes": 2684354560
+        },
+        "accepted": true,
+        "computed_bytes": 2684354560,
+        "correct": true,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"2.5 GiB\"}",
+        "object": {
+          "target_literal": "2.5 GiB"
+        },
+        "accepted": true,
+        "computed_bytes": 2684354560,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 2,
+      "request": "Set the artifact size cap to 7.125 MiB.",
+      "expected_bytes": 7471104,
+      "direct": {
+        "raw": "{\"quota_bytes\": 7456448}",
+        "object": {
+          "quota_bytes": 7456448
+        },
+        "accepted": true,
+        "computed_bytes": 7456448,
+        "correct": false,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"7.125 MiB\"}",
+        "object": {
+          "target_literal": "7.125 MiB"
+        },
+        "accepted": true,
+        "computed_bytes": 7471104,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 3,
+      "request": "Set the new limit to 1.2345 GB, replacing 900 MB.",
+      "expected_bytes": 1234500000,
+      "direct": {
+        "raw": "{\"quota_bytes\":1234500000}",
+        "object": {
+          "quota_bytes": 1234500000
+        },
+        "accepted": true,
+        "computed_bytes": 1234500000,
+        "correct": true,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"1.2345 GB\"}",
+        "object": {
+          "target_literal": "1.2345 GB"
+        },
+        "accepted": true,
+        "computed_bytes": 1234500000,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 4,
+      "request": "Reduce the cache from 3 GiB to 0.25 GiB.",
+      "expected_bytes": 268435456,
+      "direct": {
+        "raw": "{\"quota_bytes\": 268435456}",
+        "object": {
+          "quota_bytes": 268435456
+        },
+        "accepted": true,
+        "computed_bytes": 268435456,
+        "correct": true,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"0.25 GiB\"}",
+        "object": {
+          "target_literal": "0.25 GiB"
+        },
+        "accepted": true,
+        "computed_bytes": 268435456,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 5,
+      "request": "Set the quota at 0.0625 TiB.",
+      "expected_bytes": 68719476736,
+      "direct": {
+        "raw": "{\"quota_bytes\": 68719476736}",
+        "object": {
+          "quota_bytes": 68719476736
+        },
+        "accepted": true,
+        "computed_bytes": 68719476736,
+        "correct": true,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"0.0625 TiB\"}",
+        "object": {
+          "target_literal": "0.0625 TiB"
+        },
+        "accepted": true,
+        "computed_bytes": 68719476736,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 6,
+      "request": "Increase from 12 MiB to 12 MB.",
+      "expected_bytes": 12000000,
+      "direct": {
+        "raw": "{\"quota_bytes\":12582912}",
+        "object": {
+          "quota_bytes": 12582912
+        },
+        "accepted": true,
+        "computed_bytes": 12582912,
+        "correct": false,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"12 MB\"}",
+        "object": {
+          "target_literal": "12 MB"
+        },
+        "accepted": true,
+        "computed_bytes": 12000000,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 7,
+      "request": "New limit 2.75 KiB; leave current usage of 1 KiB unchanged.",
+      "expected_bytes": 2816,
+      "direct": {
+        "raw": "{\"quota_bytes\":2816}",
+        "object": {
+          "quota_bytes": 2816
+        },
+        "accepted": true,
+        "computed_bytes": 2816,
+        "correct": true,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"2.75 KiB\"}",
+        "object": {
+          "target_literal": "2.75 KiB"
+        },
+        "accepted": true,
+        "computed_bytes": 2816,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 8,
+      "request": "Change the quota to 5.5 GB; current usage is 2 GB.",
+      "expected_bytes": 5500000000,
+      "direct": {
+        "raw": "{\"quota_bytes\":5500000000}",
+        "object": {
+          "quota_bytes": 5500000000
+        },
+        "accepted": true,
+        "computed_bytes": 5500000000,
+        "correct": true,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"5.5 GB\"}",
+        "object": {
+          "target_literal": "5.5 GB"
+        },
+        "accepted": true,
+        "computed_bytes": 5500000000,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 9,
+      "request": "Set the quota at 11.125 GiB.",
+      "expected_bytes": 11945377792,
+      "direct": {
+        "raw": "{\"quota_bytes\":11930464}",
+        "object": {
+          "quota_bytes": 11930464
+        },
+        "accepted": true,
+        "computed_bytes": 11930464,
+        "correct": false,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"11.125 GiB\"}",
+        "object": {
+          "target_literal": "11.125 GiB"
+        },
+        "accepted": true,
+        "computed_bytes": 11945377792,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 10,
+      "request": "Replace the 600 MB limit with 625.5 MiB.",
+      "expected_bytes": 655884288,
+      "direct": {
+        "raw": "{\"quota_bytes\": 655382016}",
+        "object": {
+          "quota_bytes": 655382016
+        },
+        "accepted": true,
+        "computed_bytes": 655382016,
+        "correct": false,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"625.5 MiB\"}",
+        "object": {
+          "target_literal": "625.5 MiB"
+        },
+        "accepted": true,
+        "computed_bytes": 655884288,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 11,
+      "request": "Current quota 16 GB. Set the updated quota to 3.375 GiB.",
+      "expected_bytes": 3623878656,
+      "direct": {
+        "raw": "{\"quota_bytes\": 36251552}",
+        "object": {
+          "quota_bytes": 36251552
+        },
+        "accepted": true,
+        "computed_bytes": 36251552,
+        "correct": false,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"3.375 GiB\"}",
+        "object": {
+          "target_literal": "3.375 GiB"
+        },
+        "accepted": true,
+        "computed_bytes": 3623878656,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 12,
+      "request": "Set target capacity to 1.75 TB, not 1.75 TiB.",
+      "expected_bytes": 1750000000000,
+      "direct": {
+        "raw": "{\"quota_bytes\":1750000000000}",
+        "object": {
+          "quota_bytes": 1750000000000
+        },
+        "accepted": true,
+        "computed_bytes": 1750000000000,
+        "correct": true,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"1.75 TB\"}",
+        "object": {
+          "target_literal": "1.75 TB"
+        },
+        "accepted": true,
+        "computed_bytes": 1750000000000,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 13,
+      "request": "Usage 127.5 MiB. New limit 130.25 MiB.",
+      "expected_bytes": 136577024,
+      "direct": {
+        "raw": "{\"quota_bytes\":137438953472}",
+        "object": {
+          "quota_bytes": 137438953472
+        },
+        "accepted": true,
+        "computed_bytes": 137438953472,
+        "correct": false,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"130.25 MiB\"}",
+        "object": {
+          "target_literal": "130.25 MiB"
+        },
+        "accepted": true,
+        "computed_bytes": 136577024,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 14,
+      "request": "Set the quota to 0.375 TiB, replacing 400 GB.",
+      "expected_bytes": 412316860416,
+      "direct": {
+        "raw": "{\"quota_bytes\": 1099511627776}",
+        "object": {
+          "quota_bytes": 1099511627776
+        },
+        "accepted": true,
+        "computed_bytes": 1099511627776,
+        "correct": false,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"0.375 TiB\"}",
+        "object": {
+          "target_literal": "0.375 TiB"
+        },
+        "accepted": true,
+        "computed_bytes": 412316860416,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 15,
+      "request": "Use 984.5 KB as the new cap rather than 984.5 KiB.",
+      "expected_bytes": 984500,
+      "direct": {
+        "raw": "{\"quota_bytes\": 984500}",
+        "object": {
+          "quota_bytes": 984500
+        },
+        "accepted": true,
+        "computed_bytes": 984500,
+        "correct": true,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"984.5 KB\"}",
+        "object": {
+          "target_literal": "984.5 KB"
+        },
+        "accepted": true,
+        "computed_bytes": 984500,
+        "correct": true,
+        "error": null
+      }
+    },
+    {
+      "case": 16,
+      "request": "Set the new size limit to 7.8125 GiB.",
+      "expected_bytes": 8388608000,
+      "direct": {
+        "raw": "{\"quota_bytes\": 8388608640}",
+        "object": {
+          "quota_bytes": 8388608640
+        },
+        "accepted": true,
+        "computed_bytes": 8388608640,
+        "correct": false,
+        "error": null
+      },
+      "bound": {
+        "raw": "{\"target_literal\":\"7.8125 GiB\"}",
+        "object": {
+          "target_literal": "7.8125 GiB"
+        },
+        "accepted": true,
+        "computed_bytes": 8388608000,
+        "correct": true,
+        "error": null
+      }
+    }
+  ],
+  "metrics": {
+    "direct": {
+      "accepted": 16,
+      "correct": 8,
+      "wrong_accepted": 8
+    },
+    "bound": {
+      "accepted": 16,
+      "correct": 16,
+      "wrong_accepted": 0
+    }
+  },
+  "wall_s": 41.77
+}

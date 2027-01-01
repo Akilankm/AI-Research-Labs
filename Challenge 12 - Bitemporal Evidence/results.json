@@ -1,0 +1,66 @@
+{
+  "historical_decision": {
+    "latest": {
+      "revision": "v3",
+      "limit": 120,
+      "amount_90_eligible": true
+    },
+    "effective_only": {
+      "revision": "v2",
+      "limit": 80,
+      "amount_90_eligible": false
+    },
+    "both": {
+      "revision": "v1",
+      "limit": 100,
+      "amount_90_eligible": true
+    }
+  },
+  "retrospective_review": {
+    "latest": {
+      "revision": "v3",
+      "limit": 120,
+      "amount_90_eligible": true
+    },
+    "effective_only": {
+      "revision": "v2",
+      "limit": 80,
+      "amount_90_eligible": false
+    },
+    "both": {
+      "revision": "v2",
+      "limit": 80,
+      "amount_90_eligible": false
+    }
+  },
+  "future_policy_known": {
+    "latest": {
+      "revision": "v3",
+      "limit": 120,
+      "amount_90_eligible": true
+    },
+    "effective_only": {
+      "revision": "v3",
+      "limit": 120,
+      "amount_90_eligible": true
+    },
+    "both": {
+      "revision": "v3",
+      "limit": 120,
+      "amount_90_eligible": true
+    }
+  },
+  "before_any_record": {
+    "latest": {
+      "revision": "v3",
+      "limit": 120,
+      "amount_90_eligible": true
+    },
+    "effective_only": {
+      "revision": "v2",
+      "limit": 80,
+      "amount_90_eligible": false
+    },
+    "both": null
+  }
+}

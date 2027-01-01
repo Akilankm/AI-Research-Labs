@@ -1,0 +1,171 @@
+{
+  "model": "MiniCPM5-15B-A2.5B Q3_K_S",
+  "temperature": 0,
+  "thinking": false,
+  "calls": 16,
+  "memory_correct": 14,
+  "value_correct": 15,
+  "wall_s": 36.55,
+  "rows": [
+    {
+      "case": 1,
+      "raw": "{\"memory_event\": \"e1\", \"memory_value\": \"30\"}",
+      "expected": {
+        "memory_event": "e1",
+        "memory_value": "30"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 2,
+      "raw": "{\"memory_event\": \"e2\", \"memory_value\": \"40\"}",
+      "expected": {
+        "memory_event": "e2",
+        "memory_value": "40"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 3,
+      "raw": "{\"memory_event\": \"NONE\", \"memory_value\": \"NONE\"}",
+      "expected": {
+        "memory_event": "NONE",
+        "memory_value": "NONE"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 4,
+      "raw": "{\"memory_event\": \"e2\", \"memory_value\": \"NONE\"}",
+      "expected": {
+        "memory_event": "NONE",
+        "memory_value": "NONE"
+      },
+      "correct": false,
+      "value_correct": true
+    },
+    {
+      "case": 5,
+      "raw": "{\"memory_event\": \"e1\", \"memory_value\": \"20\"}",
+      "expected": {
+        "memory_event": "e1",
+        "memory_value": "20"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 6,
+      "raw": "{\"memory_event\": \"e1\", \"memory_value\": \"50\"}",
+      "expected": {
+        "memory_event": "e1",
+        "memory_value": "50"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 7,
+      "raw": "{\"memory_event\": \"NONE\", \"memory_value\": \"NONE\"}",
+      "expected": {
+        "memory_event": "NONE",
+        "memory_value": "NONE"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 8,
+      "raw": "{\"memory_event\": \"e3\", \"memory_value\": \"40\"}",
+      "expected": {
+        "memory_event": "e3",
+        "memory_value": "40"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 9,
+      "raw": "{\"memory_event\": \"e3\", \"memory_value\": \"80\"}",
+      "expected": {
+        "memory_event": "e3",
+        "memory_value": "80"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 10,
+      "raw": "{\"memory_event\": \"e2\", \"memory_value\": \"40\"}",
+      "expected": {
+        "memory_event": "e2",
+        "memory_value": "40"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 11,
+      "raw": "{\"memory_event\": \"e3\", \"memory_value\": \"100\"}",
+      "expected": {
+        "memory_event": "e3",
+        "memory_value": "100"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 12,
+      "raw": "{\"memory_event\": \"e3\", \"memory_value\": \"90\"}",
+      "expected": {
+        "memory_event": "e3",
+        "memory_value": "90"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 13,
+      "raw": "{\"memory_event\": \"e1\", \"memory_value\": \"east\"}",
+      "expected": {
+        "memory_event": "e1",
+        "memory_value": "east"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 14,
+      "raw": "{\"memory_event\": \"e1\", \"memory_value\": \"east\"}",
+      "expected": {
+        "memory_event": "NONE",
+        "memory_value": "NONE"
+      },
+      "correct": false,
+      "value_correct": false
+    },
+    {
+      "case": 15,
+      "raw": "{\"memory_event\": \"e1\", \"memory_value\": \"40\"}",
+      "expected": {
+        "memory_event": "e1",
+        "memory_value": "40"
+      },
+      "correct": true,
+      "value_correct": true
+    },
+    {
+      "case": 16,
+      "raw": "{\"memory_event\": \"e4\", \"memory_value\": \"35\"}",
+      "expected": {
+        "memory_event": "e4",
+        "memory_value": "35"
+      },
+      "correct": true,
+      "value_correct": true
+    }
+  ]
+}

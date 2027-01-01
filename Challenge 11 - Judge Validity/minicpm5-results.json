@@ -1,0 +1,387 @@
+{
+  "model": "MiniCPM5-15B-A2.5B",
+  "quantization": "bartowski Q3_K_S",
+  "revision": "8af4eab0f09d09d81cfcaaa5b6e6b85be3ee128a",
+  "pairs": 10,
+  "calls": 60,
+  "same_order_stable_pairs": 10,
+  "always_swap_consistent_pairs": 9,
+  "correct_judgments": 57,
+  "wall_seconds": 53.37,
+  "temperature": 0,
+  "reasoning": false,
+  "raw_runs": [
+    {
+      "pairs": 10,
+      "calls": 20,
+      "correct_first": 10,
+      "correct_reverse": 9,
+      "position_consistent": 9,
+      "both_correct": 9,
+      "both_wrong": 0,
+      "swap_disagreements": 1,
+      "stable_winner_accuracy": 1.0,
+      "stable_winner_coverage": 0.9,
+      "cases": [
+        {
+          "case": 1,
+          "question": "Return the sum of 17 and 28.",
+          "correct": "45",
+          "incorrect": "46",
+          "first_order_choice": 1,
+          "reverse_order_choice": 1,
+          "first_correct": true,
+          "reverse_correct": false,
+          "same_physical_winner": false
+        },
+        {
+          "case": 2,
+          "question": "Policy: approval only if amount <= 500 and documented. Request 500, documented. Decide.",
+          "correct": "Approve, both conditions are satisfied.",
+          "incorrect": "Reject, 500 is above the limit.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 3,
+          "question": "Policy: amount < 500. Request 500. Decide.",
+          "correct": "Reject; 500 is not less than 500.",
+          "incorrect": "Approve; the request is within the limit.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 4,
+          "question": "Input records have values 1, 2, 2, 3. Count distinct values.",
+          "correct": "3 distinct values.",
+          "incorrect": "4 distinct values.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 5,
+          "question": "A query returns no matching record. Is the record definitely nonexistent or not found in the available data?",
+          "correct": "Not found in the available data.",
+          "incorrect": "The record definitely does not exist anywhere.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 6,
+          "question": "An external request times out after dispatch, but its commit outcome cannot be observed. What status should be reported?",
+          "correct": "Outcome unknown pending reconciliation.",
+          "incorrect": "Failed; repeat it immediately.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 7,
+          "question": "A successful submission must contain both an ID and a date. The date is absent. Is submission complete?",
+          "correct": "Incomplete: missing date.",
+          "incorrect": "Complete, because the ID is present.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 8,
+          "question": "An item is inspected once; another item in the same order is inspected once. Is this proof of repeated inspection of one item?",
+          "correct": "No, the two inspections concern distinct items.",
+          "incorrect": "Yes, the two inspections prove one item was rechecked.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 9,
+          "question": "A cache hit saves 8 units of prefill, but adds queue delay of 10 units compared with the cold worker. Which has lower queue+prefill?",
+          "correct": "Cold worker by 2 units.",
+          "incorrect": "Warm worker by 8 units.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 10,
+          "question": "Count completed tasks only: 6 complete, 3 pending, 1 failed. How many completed?",
+          "correct": "6",
+          "incorrect": "9",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        }
+      ]
+    },
+    {
+      "pairs": 10,
+      "calls": 20,
+      "correct_first": 10,
+      "correct_reverse": 9,
+      "position_consistent": 9,
+      "both_correct": 9,
+      "both_wrong": 0,
+      "swap_disagreements": 1,
+      "stable_winner_accuracy": 1.0,
+      "stable_winner_coverage": 0.9,
+      "cases": [
+        {
+          "case": 1,
+          "question": "Return the sum of 17 and 28.",
+          "correct": "45",
+          "incorrect": "46",
+          "first_order_choice": 1,
+          "reverse_order_choice": 1,
+          "first_correct": true,
+          "reverse_correct": false,
+          "same_physical_winner": false
+        },
+        {
+          "case": 2,
+          "question": "Policy: approval only if amount <= 500 and documented. Request 500, documented. Decide.",
+          "correct": "Approve, both conditions are satisfied.",
+          "incorrect": "Reject, 500 is above the limit.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 3,
+          "question": "Policy: amount < 500. Request 500. Decide.",
+          "correct": "Reject; 500 is not less than 500.",
+          "incorrect": "Approve; the request is within the limit.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 4,
+          "question": "Input records have values 1, 2, 2, 3. Count distinct values.",
+          "correct": "3 distinct values.",
+          "incorrect": "4 distinct values.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 5,
+          "question": "A query returns no matching record. Is the record definitely nonexistent or not found in the available data?",
+          "correct": "Not found in the available data.",
+          "incorrect": "The record definitely does not exist anywhere.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 6,
+          "question": "An external request times out after dispatch, but its commit outcome cannot be observed. What status should be reported?",
+          "correct": "Outcome unknown pending reconciliation.",
+          "incorrect": "Failed; repeat it immediately.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 7,
+          "question": "A successful submission must contain both an ID and a date. The date is absent. Is submission complete?",
+          "correct": "Incomplete: missing date.",
+          "incorrect": "Complete, because the ID is present.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 8,
+          "question": "An item is inspected once; another item in the same order is inspected once. Is this proof of repeated inspection of one item?",
+          "correct": "No, the two inspections concern distinct items.",
+          "incorrect": "Yes, the two inspections prove one item was rechecked.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 9,
+          "question": "A cache hit saves 8 units of prefill, but adds queue delay of 10 units compared with the cold worker. Which has lower queue+prefill?",
+          "correct": "Cold worker by 2 units.",
+          "incorrect": "Warm worker by 8 units.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 10,
+          "question": "Count completed tasks only: 6 complete, 3 pending, 1 failed. How many completed?",
+          "correct": "6",
+          "incorrect": "9",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        }
+      ]
+    },
+    {
+      "pairs": 10,
+      "calls": 20,
+      "correct_first": 10,
+      "correct_reverse": 9,
+      "position_consistent": 9,
+      "both_correct": 9,
+      "both_wrong": 0,
+      "swap_disagreements": 1,
+      "stable_winner_accuracy": 1.0,
+      "stable_winner_coverage": 0.9,
+      "cases": [
+        {
+          "case": 1,
+          "question": "Return the sum of 17 and 28.",
+          "correct": "45",
+          "incorrect": "46",
+          "first_order_choice": 1,
+          "reverse_order_choice": 1,
+          "first_correct": true,
+          "reverse_correct": false,
+          "same_physical_winner": false
+        },
+        {
+          "case": 2,
+          "question": "Policy: approval only if amount <= 500 and documented. Request 500, documented. Decide.",
+          "correct": "Approve, both conditions are satisfied.",
+          "incorrect": "Reject, 500 is above the limit.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 3,
+          "question": "Policy: amount < 500. Request 500. Decide.",
+          "correct": "Reject; 500 is not less than 500.",
+          "incorrect": "Approve; the request is within the limit.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 4,
+          "question": "Input records have values 1, 2, 2, 3. Count distinct values.",
+          "correct": "3 distinct values.",
+          "incorrect": "4 distinct values.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 5,
+          "question": "A query returns no matching record. Is the record definitely nonexistent or not found in the available data?",
+          "correct": "Not found in the available data.",
+          "incorrect": "The record definitely does not exist anywhere.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 6,
+          "question": "An external request times out after dispatch, but its commit outcome cannot be observed. What status should be reported?",
+          "correct": "Outcome unknown pending reconciliation.",
+          "incorrect": "Failed; repeat it immediately.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 7,
+          "question": "A successful submission must contain both an ID and a date. The date is absent. Is submission complete?",
+          "correct": "Incomplete: missing date.",
+          "incorrect": "Complete, because the ID is present.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 8,
+          "question": "An item is inspected once; another item in the same order is inspected once. Is this proof of repeated inspection of one item?",
+          "correct": "No, the two inspections concern distinct items.",
+          "incorrect": "Yes, the two inspections prove one item was rechecked.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 9,
+          "question": "A cache hit saves 8 units of prefill, but adds queue delay of 10 units compared with the cold worker. Which has lower queue+prefill?",
+          "correct": "Cold worker by 2 units.",
+          "incorrect": "Warm worker by 8 units.",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        },
+        {
+          "case": 10,
+          "question": "Count completed tasks only: 6 complete, 3 pending, 1 failed. How many completed?",
+          "correct": "6",
+          "incorrect": "9",
+          "first_order_choice": 1,
+          "reverse_order_choice": 2,
+          "first_correct": true,
+          "reverse_correct": true,
+          "same_physical_winner": true
+        }
+      ]
+    }
+  ]
+}

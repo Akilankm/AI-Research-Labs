@@ -1,0 +1,10 @@
+{
+  "physical_event_count": 5,
+  "order_event_exposures": 6,
+  "physical_dispatches": 1,
+  "order_dispatch_exposures": 2,
+  "physical_cost": 28,
+  "naive_flattened_cost": 40,
+  "order_adjacent_inspect_pairs": 2,
+  "item_adjacent_inspect_pairs": 0
+}

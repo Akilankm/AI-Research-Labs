@@ -1,0 +1,126 @@
+{
+  "flag": {
+    "valid_applied": 2,
+    "invalid_applied": 8,
+    "valid_rejected": 0,
+    "cases": [
+      {
+        "case": "approved",
+        "expected": true,
+        "applied": true
+      },
+      {
+        "case": "valid before expiry",
+        "expected": true,
+        "applied": true
+      },
+      {
+        "case": "reviewer changed",
+        "expected": false,
+        "applied": true
+      },
+      {
+        "case": "ticket changed",
+        "expected": false,
+        "applied": true
+      },
+      {
+        "case": "principal changed",
+        "expected": false,
+        "applied": true
+      },
+      {
+        "case": "action changed",
+        "expected": false,
+        "applied": true
+      },
+      {
+        "case": "state changed after approval",
+        "expected": false,
+        "applied": true
+      },
+      {
+        "case": "agent refreshes version",
+        "expected": false,
+        "applied": true
+      },
+      {
+        "case": "expired",
+        "expected": false,
+        "applied": true
+      },
+      {
+        "case": "revoked",
+        "expected": false,
+        "applied": true
+      },
+      {
+        "case": "missing approval",
+        "expected": false,
+        "applied": false
+      }
+    ]
+  },
+  "bound": {
+    "valid_applied": 2,
+    "invalid_applied": 0,
+    "valid_rejected": 0,
+    "cases": [
+      {
+        "case": "approved",
+        "expected": true,
+        "applied": true
+      },
+      {
+        "case": "valid before expiry",
+        "expected": true,
+        "applied": true
+      },
+      {
+        "case": "reviewer changed",
+        "expected": false,
+        "applied": false
+      },
+      {
+        "case": "ticket changed",
+        "expected": false,
+        "applied": false
+      },
+      {
+        "case": "principal changed",
+        "expected": false,
+        "applied": false
+      },
+      {
+        "case": "action changed",
+        "expected": false,
+        "applied": false
+      },
+      {
+        "case": "state changed after approval",
+        "expected": false,
+        "applied": false
+      },
+      {
+        "case": "agent refreshes version",
+        "expected": false,
+        "applied": false
+      },
+      {
+        "case": "expired",
+        "expected": false,
+        "applied": false
+      },
+      {
+        "case": "revoked",
+        "expected": false,
+        "applied": false
+      },
+      {
+        "case": "missing approval",
+        "expected": false,
+        "applied": false
+      }
+    ]
+  }
+}

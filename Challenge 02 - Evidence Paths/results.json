@@ -1,0 +1,440 @@
+{
+  "synthetic": true,
+  "llm_used": false,
+  "cases": 8,
+  "methods": {
+    "broad_3hop": {
+      "tp": 7,
+      "fp": 106,
+      "fn": 0,
+      "exact": 1,
+      "candidates": 113,
+      "precision": 0.0619,
+      "recall": 1.0,
+      "exact_match": 0.125
+    },
+    "typed_path": {
+      "tp": 7,
+      "fp": 104,
+      "fn": 0,
+      "exact": 3,
+      "candidates": 111,
+      "precision": 0.0631,
+      "recall": 1.0,
+      "exact_match": 0.375
+    },
+    "typed_service_join": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "exact": 8,
+      "candidates": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "exact_match": 1.0
+    }
+  },
+  "case_results": [
+    {
+      "case": "clean",
+      "truth": [
+        "RB-pay"
+      ],
+      "retrievals": {
+        "broad_3hop": [
+          "RB-pay"
+        ],
+        "typed_path": [
+          "RB-pay"
+        ],
+        "typed_service_join": [
+          "RB-pay"
+        ]
+      },
+      "proofs": [
+        {
+          "ticket": "T-1",
+          "service": "Payments",
+          "team": "Ops",
+          "runbook": "RB-pay",
+          "service_join_verified": true
+        }
+      ]
+    },
+    {
+      "case": "shared_owner",
+      "truth": [
+        "RB-pay"
+      ],
+      "retrievals": {
+        "broad_3hop": [
+          "RB-billing",
+          "RB-pay"
+        ],
+        "typed_path": [
+          "RB-billing",
+          "RB-pay"
+        ],
+        "typed_service_join": [
+          "RB-pay"
+        ]
+      },
+      "proofs": [
+        {
+          "ticket": "T-1",
+          "service": "Payments",
+          "team": "Ops",
+          "runbook": "RB-pay",
+          "service_join_verified": true
+        }
+      ]
+    },
+    {
+      "case": "owner_hub_100_decoys",
+      "truth": [
+        "RB-pay"
+      ],
+      "retrievals": {
+        "broad_3hop": [
+          "RB-other-0",
+          "RB-other-1",
+          "RB-other-10",
+          "RB-other-11",
+          "RB-other-12",
+          "RB-other-13",
+          "RB-other-14",
+          "RB-other-15",
+          "RB-other-16",
+          "RB-other-17",
+          "RB-other-18",
+          "RB-other-19",
+          "RB-other-2",
+          "RB-other-20",
+          "RB-other-21",
+          "RB-other-22",
+          "RB-other-23",
+          "RB-other-24",
+          "RB-other-25",
+          "RB-other-26",
+          "RB-other-27",
+          "RB-other-28",
+          "RB-other-29",
+          "RB-other-3",
+          "RB-other-30",
+          "RB-other-31",
+          "RB-other-32",
+          "RB-other-33",
+          "RB-other-34",
+          "RB-other-35",
+          "RB-other-36",
+          "RB-other-37",
+          "RB-other-38",
+          "RB-other-39",
+          "RB-other-4",
+          "RB-other-40",
+          "RB-other-41",
+          "RB-other-42",
+          "RB-other-43",
+          "RB-other-44",
+          "RB-other-45",
+          "RB-other-46",
+          "RB-other-47",
+          "RB-other-48",
+          "RB-other-49",
+          "RB-other-5",
+          "RB-other-50",
+          "RB-other-51",
+          "RB-other-52",
+          "RB-other-53",
+          "RB-other-54",
+          "RB-other-55",
+          "RB-other-56",
+          "RB-other-57",
+          "RB-other-58",
+          "RB-other-59",
+          "RB-other-6",
+          "RB-other-60",
+          "RB-other-61",
+          "RB-other-62",
+          "RB-other-63",
+          "RB-other-64",
+          "RB-other-65",
+          "RB-other-66",
+          "RB-other-67",
+          "RB-other-68",
+          "RB-other-69",
+          "RB-other-7",
+          "RB-other-70",
+          "RB-other-71",
+          "RB-other-72",
+          "RB-other-73",
+          "RB-other-74",
+          "RB-other-75",
+          "RB-other-76",
+          "RB-other-77",
+          "RB-other-78",
+          "RB-other-79",
+          "RB-other-8",
+          "RB-other-80",
+          "RB-other-81",
+          "RB-other-82",
+          "RB-other-83",
+          "RB-other-84",
+          "RB-other-85",
+          "RB-other-86",
+          "RB-other-87",
+          "RB-other-88",
+          "RB-other-89",
+          "RB-other-9",
+          "RB-other-90",
+          "RB-other-91",
+          "RB-other-92",
+          "RB-other-93",
+          "RB-other-94",
+          "RB-other-95",
+          "RB-other-96",
+          "RB-other-97",
+          "RB-other-98",
+          "RB-other-99",
+          "RB-pay"
+        ],
+        "typed_path": [
+          "RB-other-0",
+          "RB-other-1",
+          "RB-other-10",
+          "RB-other-11",
+          "RB-other-12",
+          "RB-other-13",
+          "RB-other-14",
+          "RB-other-15",
+          "RB-other-16",
+          "RB-other-17",
+          "RB-other-18",
+          "RB-other-19",
+          "RB-other-2",
+          "RB-other-20",
+          "RB-other-21",
+          "RB-other-22",
+          "RB-other-23",
+          "RB-other-24",
+          "RB-other-25",
+          "RB-other-26",
+          "RB-other-27",
+          "RB-other-28",
+          "RB-other-29",
+          "RB-other-3",
+          "RB-other-30",
+          "RB-other-31",
+          "RB-other-32",
+          "RB-other-33",
+          "RB-other-34",
+          "RB-other-35",
+          "RB-other-36",
+          "RB-other-37",
+          "RB-other-38",
+          "RB-other-39",
+          "RB-other-4",
+          "RB-other-40",
+          "RB-other-41",
+          "RB-other-42",
+          "RB-other-43",
+          "RB-other-44",
+          "RB-other-45",
+          "RB-other-46",
+          "RB-other-47",
+          "RB-other-48",
+          "RB-other-49",
+          "RB-other-5",
+          "RB-other-50",
+          "RB-other-51",
+          "RB-other-52",
+          "RB-other-53",
+          "RB-other-54",
+          "RB-other-55",
+          "RB-other-56",
+          "RB-other-57",
+          "RB-other-58",
+          "RB-other-59",
+          "RB-other-6",
+          "RB-other-60",
+          "RB-other-61",
+          "RB-other-62",
+          "RB-other-63",
+          "RB-other-64",
+          "RB-other-65",
+          "RB-other-66",
+          "RB-other-67",
+          "RB-other-68",
+          "RB-other-69",
+          "RB-other-7",
+          "RB-other-70",
+          "RB-other-71",
+          "RB-other-72",
+          "RB-other-73",
+          "RB-other-74",
+          "RB-other-75",
+          "RB-other-76",
+          "RB-other-77",
+          "RB-other-78",
+          "RB-other-79",
+          "RB-other-8",
+          "RB-other-80",
+          "RB-other-81",
+          "RB-other-82",
+          "RB-other-83",
+          "RB-other-84",
+          "RB-other-85",
+          "RB-other-86",
+          "RB-other-87",
+          "RB-other-88",
+          "RB-other-89",
+          "RB-other-9",
+          "RB-other-90",
+          "RB-other-91",
+          "RB-other-92",
+          "RB-other-93",
+          "RB-other-94",
+          "RB-other-95",
+          "RB-other-96",
+          "RB-other-97",
+          "RB-other-98",
+          "RB-other-99",
+          "RB-pay"
+        ],
+        "typed_service_join": [
+          "RB-pay"
+        ]
+      },
+      "proofs": [
+        {
+          "ticket": "T-1",
+          "service": "Payments",
+          "team": "Ops",
+          "runbook": "RB-pay",
+          "service_join_verified": true
+        }
+      ]
+    },
+    {
+      "case": "wrong_direction",
+      "truth": [
+        "RB-pay"
+      ],
+      "retrievals": {
+        "broad_3hop": [
+          "RB-pay",
+          "RB-reversed"
+        ],
+        "typed_path": [
+          "RB-pay"
+        ],
+        "typed_service_join": [
+          "RB-pay"
+        ]
+      },
+      "proofs": [
+        {
+          "ticket": "T-1",
+          "service": "Payments",
+          "team": "Ops",
+          "runbook": "RB-pay",
+          "service_join_verified": true
+        }
+      ]
+    },
+    {
+      "case": "unrelated_shortcut",
+      "truth": [
+        "RB-pay"
+      ],
+      "retrievals": {
+        "broad_3hop": [
+          "RB-marketing",
+          "RB-pay"
+        ],
+        "typed_path": [
+          "RB-pay"
+        ],
+        "typed_service_join": [
+          "RB-pay"
+        ]
+      },
+      "proofs": [
+        {
+          "ticket": "T-1",
+          "service": "Payments",
+          "team": "Ops",
+          "runbook": "RB-pay",
+          "service_join_verified": true
+        }
+      ]
+    },
+    {
+      "case": "missing_service_specific_evidence",
+      "truth": [],
+      "retrievals": {
+        "broad_3hop": [
+          "RB-billing"
+        ],
+        "typed_path": [
+          "RB-billing"
+        ],
+        "typed_service_join": []
+      },
+      "proofs": []
+    },
+    {
+      "case": "two_valid_services",
+      "truth": [
+        "RB-billing",
+        "RB-pay"
+      ],
+      "retrievals": {
+        "broad_3hop": [
+          "RB-billing",
+          "RB-forecast",
+          "RB-pay"
+        ],
+        "typed_path": [
+          "RB-billing",
+          "RB-forecast",
+          "RB-pay"
+        ],
+        "typed_service_join": [
+          "RB-billing",
+          "RB-pay"
+        ]
+      },
+      "proofs": [
+        {
+          "ticket": "T-1",
+          "service": "Billing",
+          "team": "FinanceOps",
+          "runbook": "RB-billing",
+          "service_join_verified": true
+        },
+        {
+          "ticket": "T-1",
+          "service": "Payments",
+          "team": "Ops",
+          "runbook": "RB-pay",
+          "service_join_verified": true
+        }
+      ]
+    },
+    {
+      "case": "missing_about_edge",
+      "truth": [],
+      "retrievals": {
+        "broad_3hop": [
+          "RB-pay"
+        ],
+        "typed_path": [
+          "RB-pay"
+        ],
+        "typed_service_join": []
+      },
+      "proofs": []
+    }
+  ]
+}

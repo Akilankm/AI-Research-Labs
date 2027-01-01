@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "actual_gpu_benchmark": false,
+  "sparse": {
+    "round_robin": {
+      "requests": 120,
+      "cache_hit_rate": 0.725,
+      "uncached_prefill_tokens": 89088,
+      "p95_queue_plus_prefill_units": 4.25,
+      "max_queue_units": 0
+    },
+    "least_queued_work": {
+      "requests": 120,
+      "cache_hit_rate": 0.7417,
+      "uncached_prefill_tokens": 80896,
+      "p95_queue_plus_prefill_units": 4.25,
+      "max_queue_units": 0
+    },
+    "cache_first": {
+      "requests": 120,
+      "cache_hit_rate": 0.7417,
+      "uncached_prefill_tokens": 80896,
+      "p95_queue_plus_prefill_units": 4.25,
+      "max_queue_units": 0
+    },
+    "queue_plus_prefill": {
+      "requests": 120,
+      "cache_hit_rate": 0.7417,
+      "uncached_prefill_tokens": 80896,
+      "p95_queue_plus_prefill_units": 4.25,
+      "max_queue_units": 0
+    }
+  },
+  "burst": {
+    "round_robin": {
+      "requests": 120,
+      "cache_hit_rate": 0.725,
+      "uncached_prefill_tokens": 89088,
+      "p95_queue_plus_prefill_units": 56.0,
+      "max_queue_units": 65.25
+    },
+    "least_queued_work": {
+      "requests": 120,
+      "cache_hit_rate": 0.75,
+      "uncached_prefill_tokens": 84992,
+      "p95_queue_plus_prefill_units": 8.25,
+      "max_queue_units": 6.25
+    },
+    "cache_first": {
+      "requests": 120,
+      "cache_hit_rate": 0.9333,
+      "uncached_prefill_tokens": 33792,
+      "p95_queue_plus_prefill_units": 85.0,
+      "max_queue_units": 90.25
+    },
+    "queue_plus_prefill": {
+      "requests": 120,
+      "cache_hit_rate": 0.9083,
+      "uncached_prefill_tokens": 44032,
+      "p95_queue_plus_prefill_units": 6.5,
+      "max_queue_units": 6.25
+    }
+  }
+}
